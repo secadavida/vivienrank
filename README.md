@@ -45,14 +45,21 @@ fuente oficial cae, la app responde con `data/*.json` e indica el corte.
 
 ## Cómo correrlo
 
+Requisito: Node 20+ (probado con Node 26).
+
 ```bash
 npm install
-npm run dev      # local: http://localhost:5173
+npm run dev      # front local: http://localhost:5173
 npm run build    # verifica: tsc + vite build → dist/
+npm run preview  # sirve dist/ local para previsualizar el build
 ```
 
 Sin secretos: el MVP no exige variables de entorno (ver `.env.example`).
 Rutas: `/` analizar · `/ficha` diagnóstico · `/ranking` comparador.
+
+> Nota: `npm run dev` sirve solo el front (Vite no ejecuta `/api/*`).
+> Para probar extracción por URL y geo en local, usar `npx vercel dev`
+> (ejecuta las Functions de `api/` igual que producción).
 
 ## Arquitectura (reglas que no se negocian)
 
