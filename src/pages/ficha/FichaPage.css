@@ -1,0 +1,3 @@
+.ficha-page { max-width: 560px; margin: 0 auto; padding: 20px; display: flex; flex-direction: column; gap: 16px; }
+.ficha-page .aviso { background: var(--gold-soft); border: 1px solid var(--line); border-radius: 10px; padding: 12px; font-size: 13px; }
+.ficha-page .estado { color: var(--muted); font-size: 14px; }

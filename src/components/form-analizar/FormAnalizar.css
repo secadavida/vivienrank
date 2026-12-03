@@ -1,0 +1,17 @@
+.form-analizar { background: var(--ivory); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; }
+.form-analizar label { font-size: 11px; font-weight: bold; }
+.form-analizar-row { display: flex; gap: 8px; margin-top: 10px; }
+.form-analizar input { flex: 1; padding: 12px; border: 1px solid var(--line); border-radius: 10px; font-size: 13px; }
+.form-analizar button { background: var(--gold); color: #fff; border: 0; border-radius: 10px; padding: 0 14px; font-weight: bold; }
+.form-analizar button:disabled { opacity: 0.4; }
+.fa-link { background: none; border: 0; color: var(--gold); font-size: 12px; font-weight: bold; margin-top: 8px; padding: 4px 0; cursor: pointer; text-decoration: underline; }
+.fa-error { background: #fdecea; border: 1px solid #f5c6c0; color: #8a2b23; border-radius: 10px; padding: 10px 12px; font-size: 13px; margin: 10px 0 0; }
+.fa-datos { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 12px; }
+.fa-aviso { font-size: 12px; opacity: 0.8; margin: 0 0 8px; overflow-wrap: anywhere; }
+.fa-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.fa-grid label { display: flex; flex-direction: column; gap: 4px; font-size: 11px; font-weight: bold; }
+.fa-grid input, .fa-grid select { padding: 10px; border: 1px solid var(--line); border-radius: 10px; font-size: 14px; font-weight: normal; }
+.campo-faltante { outline: 2px solid #c0392b; background: #fef6f5; }
+.fa-faltante { font-size: 12px; color: #8a2b23; margin: 8px 0 0; }
+.fa-acciones { display: flex; gap: 12px; align-items: center; margin-top: 10px; }
+.fa-primario { background: var(--gold); color: #fff; border: 0; border-radius: 10px; padding: 12px 16px; font-weight: bold; cursor: pointer; }

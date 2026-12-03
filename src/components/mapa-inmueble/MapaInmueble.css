@@ -1,0 +1,5 @@
+.mapa-inmueble { height: 180px; background: var(--gold-soft); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.mapa-inmueble--texto { display: flex; align-items: center; justify-content: center; color: var(--gold-deep); font-size: 12px; padding: 12px; text-align: center; }
+@media (min-width: 720px) {
+  .mapa-inmueble { height: 220px; }
+}

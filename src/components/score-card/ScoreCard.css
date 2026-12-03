@@ -1,0 +1,4 @@
+.score-card { background: var(--ink); color: #fff; border-radius: 16px; padding: 20px; text-align: center; }
+.score-card span { color: var(--gold); font-size: 12px; font-weight: bold; letter-spacing: 1px; }
+.score-card strong { display: block; font-family: Georgia, serif; font-size: 64px; line-height: 1; }
+.score-card p { margin: 8px 0 0; font-size: 14px; font-weight: bold; }

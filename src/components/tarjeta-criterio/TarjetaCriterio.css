@@ -1,0 +1,4 @@
+.tarjeta-criterio { border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; background: #fff; }
+.tarjeta-criterio h3 { font-size: 11px; color: var(--muted); margin: 0; text-transform: uppercase; }
+.tarjeta-criterio .valor { font-size: 14px; font-weight: bold; margin: 6px 0; }
+.tarjeta-criterio .fuente { font-size: 10px; color: var(--muted); margin: 0; }

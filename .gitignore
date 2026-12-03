@@ -1,0 +1,15 @@
+# scratch (tickets y resultados locales, no se versionan)
+.scratch/
+
+# pen.dev canvases (prototipos locales, no se versionan)
+*.pen
+
+# deps / build
+node_modules/
+dist/
+
+# vercel / env
+.vercel
+.env
+.env.*
+!.env.example

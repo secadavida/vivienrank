@@ -1,0 +1,15 @@
+:root {
+  --bg: #ffffff;
+  --ivory: #faf7f0;
+  --gold: #b8912f;
+  --gold-deep: #8a6d22;
+  --gold-soft: #f3e9cf;
+  --ink: #1c1a15;
+  --muted: #6b655a;
+  --line: #e7ddc4;
+  --green: #2e7d4f;
+  --amber: #b7791f;
+  --red: #b3372f;
+  --radius: 12px;
+  --gap: 16px;
+}
