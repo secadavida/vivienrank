@@ -7,6 +7,8 @@ Score 0–100 comparable para decidir **qué visitar primero y qué descartar**.
 **Pregunta del reto (una frase):** ¿Este inmueble en Medellín vale lo que
 piden y qué riesgos o costos oculta según los datos oficiales?
 
+**App desplegada:** https://vivienrank.vercel.app
+
 ## Problema
 
 Quien busca vivienda decide con información asimétrica: el portal muestra el
@@ -109,8 +111,8 @@ sobre los datos citados arriba.
 
 ## Equipo
 
-- Datos: _pendiente_
-- Producto: _pendiente_
-- Front: _pendiente_
-- Back: _pendiente_
-- Pitch/QA: _pendiente_
+- Sebastián Cadavid Ahumada — secadavida@unal.edu.co
+- Juan Estevan Sinitave Rojas — jsinitave@unal.edu.co
+- Tomas Murillo Aristizabal — tmurilloa@unal.edu.co
+- Luis Santiago Martínez Duarte — lmartinezdu@unal.edu.co
+- Samuel León Serna — sleonse@unal.edu.co
